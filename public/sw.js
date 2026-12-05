@@ -1,40 +1,117 @@
-/* Service Worker: офлайн после первого посещения */
-const CACHE = 'trainer300-v1';
-const scope = self.registration.scope;
 
-self.addEventListener('install', (e) => {
-  e.waitUntil((async () => {
-    const c = await caches.open(CACHE);
-    await c.addAll(['./', './index.html', './manifest.webmanifest']);
+/* Service Worker: офлайн после первого посещения */
+const CACHE = 'trainer300-v2';
+
+self.addEventListener('install', (event) => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE);
+
+    await cache.addAll([
+      './',
+      './index.html',
+      './manifest.webmanifest'
+    ]);
+
     try {
-      const r = await fetch('./precache.json', { cache: 'no-store' });
-      const { files } = await r.json();
-      await Promise.all(files.map((f) => c.add(f).catch(() => {})));
-    } catch (_) { /* офлайн-кэш картинок дозагрузится при использовании */ }
-    self.skipWaiting();
+      const response = await fetch('./precache.json', {
+        cache: 'no-store'
+      });
+
+      if (response.ok) {
+        const { files } = await response.json();
+
+        await Promise.all(
+          files.map((file) =>
+            cache.add(file).catch(() => {})
+          )
+        );
+      }
+    } catch (_) {
+      // Предварительное кеширование необязательно
+    }
+
+    await self.skipWaiting();
   })());
 });
-self.addEventListener('activate', (e) => {
-  e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k !== CACHE) await caches.delete(k);
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+
+    await Promise.all(
+      keys
+        .filter((key) => key !== CACHE)
+        .map((key) => caches.delete(key))
+    );
+
     await self.clients.claim();
   })());
 });
-self.addEventListener('fetch', (e) => {
-  const req = e.request;
-  if (req.method !== 'GET') return;
-  const url = new URL(req.url);
-  const same = url.origin === location.origin;
+
+self.addEventListener('fetch', (event) => {
+  const request = event.request;
+
+  if (request.method !== 'GET') return;
+
+  const url = new URL(request.url);
+  const sameOrigin = url.origin === self.location.origin;
   const font = /fonts\.(googleapis|gstatic)\.com$/.test(url.hostname);
-  if (!same && !font) return;
-  if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).then((r) => { caches.open(CACHE).then((c) => c.put('./index.html', r.clone())); return r; })
-      .catch(() => caches.match('./index.html').then((r) => r || caches.match('./'))));
+
+  if (!sameOrigin && !font) return;
+
+  if (request.mode === 'navigate') {
+    event.respondWith((async () => {
+      try {
+        const response = await fetch(request);
+
+        if (response.ok) {
+          const cache = await caches.open(CACHE);
+          await cache.put('./index.html', response.clone());
+        }
+
+        return response;
+      } catch (_) {
+        return (
+          await caches.match('./index.html') ||
+          await caches.match('./')
+        );
+      }
+    })());
+
     return;
   }
-  // кэш сначала, параллельно обновляем (хешированные файлы Vite неизменны)
-  e.respondWith(caches.match(req).then((hit) => {
-    const net = fetch(req).then((r) => { if (r && (r.ok || r.type === 'opaque')) caches.open(CACHE).then((c) => c.put(req, r.clone())); return r; }).catch(() => hit);
-    return hit || net;
-  }));
+
+  event.respondWith((async () => {
+    const cached = await caches.match(request);
+
+    if (cached) {
+      event.waitUntil((async () => {
+        try {
+          const response = await fetch(request);
+
+          if (response.ok || response.type === 'opaque') {
+            const cache = await caches.open(CACHE);
+            await cache.put(request, response);
+          }
+        } catch (_) {
+          // Остаёмся на кешированной версии
+        }
+      })());
+
+      return cached;
+    }
+
+    try {
+      const response = await fetch(request);
+
+      if (response.ok || response.type === 'opaque') {
+        const cache = await caches.open(CACHE);
+        await cache.put(request, response.clone());
+      }
+
+      return response;
+    } catch (_) {
+      return Response.error();
+    }
+  })());
 });
