@@ -1,0 +1,12378 @@
+[
+ {
+  "id": 1,
+  "blockId": 1,
+  "question": "Если A = {1;2;3;4}; B = {2;3;4;5}; A ∪ B = ?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{1;2;3;4;5}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{2;3;4}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{2;3;4;5}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{4;5}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{1;2;3}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 2,
+  "blockId": 1,
+  "question": "Если A = {2;3;4;5;6}; B = {3;4;7}; A ∩ B = ?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{3;4}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{2;3;4}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{2;3;4;5;6}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{4;7}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{4}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 3,
+  "blockId": 1,
+  "question": "Если А = {3;4}; В = {1;2;3;4;}; В\\А=?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{1;2}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "1;2}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1;2}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "1;2}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "1;2}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 4,
+  "blockId": 1,
+  "question": "Если А = {2;3;4;7;8}; В = {3;4}; A\\B=?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{2;7;8}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{7;8}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{2;7}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{2;3;7;8}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{8}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 5,
+  "blockId": 1,
+  "question": "Если А = {1;3;5;7;9}; В = {7;9}; A\\B=?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{1;3;5}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{5}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{3;5}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{1;3;5;7:9}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{5;7;9}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 6,
+  "blockId": 1,
+  "question": "Если A = {1, 2, 3, 4}, B = {4, 5, 6, 7, 8}, то найти A ∪ B",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{1, 2, 3, 4, 5, 6, 7, 8}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{1, 2, 3}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{4}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "Ø",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{2, 3, 4, 5, 6, 7, 8}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 7,
+  "blockId": 1,
+  "question": "Если A = {a,b,c}, B = {d,e,f,g}. Найти A ∪ B",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{a,b,c,d,e,f,g}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "Ø",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{a,b,c}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{a,b,d,e}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{a,b,c,d,e,f}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 8,
+  "blockId": 1,
+  "question": "Если A = {a,b,c}, C = {a,f,g,k,l}, то найти множество A ∩ C",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{a}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{a,b}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "Ø",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{b, c}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{a,b,c,f,g,k,l}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 9,
+  "blockId": 1,
+  "question": "Если A = {1, 2,..., n, ...}, B = {3, 6, 9, 12,..., 3n, ...}, то найти A \\ B",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{1, 2, 4, 5, 7, 8,...}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{1, 2, 3,...}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{1, 2,..., n}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{3, 6, 9, 12, ...}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{1, 2, 3, 6, ...}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 10,
+  "blockId": 1,
+  "question": "Если A = {a,b,c}, B = {d,e,f,g}, то найти A ∩ B",
+  "answers": [
+   {
+    "id": "a",
+    "text": "Ø",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{a}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{b, c}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{b}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{a, c}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 11,
+  "blockId": 1,
+  "question": "Если A = {a,b,c}, C = {a,f,g,k,l}, B = {d,l,f,g}, то найти A ∪ B ∪ C",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{a,b,c,f,g,k,l,d}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "Ø",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{a,b,c}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{a,b,c,d,l}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{a,b,c,d,k,l,d}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 12,
+  "blockId": 1,
+  "question": "Если А={a,b,c,d,e,f}, B={a,c,e,g,k} то найти А\\В",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{b,d,f}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{a,d,f}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{e,k}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{a,b,c,d,e,f,g,k}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{a,c,e}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 13,
+  "blockId": 1,
+  "question": "A={x| 1 ≤ x ≤ 3}, B={x| x^{2} ≤ 4}. Найти множество C, равное пересечению множеств A и B",
+  "answers": [
+   {
+    "id": "a",
+    "text": "C={x| 1 ≤ x ≤ 2}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "C={x| −2 ≤ x ≤ 3}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "C={x| −4 ≤ x ≤ 4}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "C={x| 0 ≤ x ≤ 2}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "C={x| x ≤ 2}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 14,
+  "blockId": 1,
+  "question": "A={x| 1 ≤ x ≤ 3}, B={x| x^{2} ≤ 4}. Найти множество C=B\\A",
+  "answers": [
+   {
+    "id": "a",
+    "text": "C={x| −2 ≤ x < 1}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "C={x| 1 ≤ x ≤ 2}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "C={x| −2 ≤ x ≤ 1}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "C={x| 2 ≤ x ≤ 3}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "C={x| x ≤ 2}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 15,
+  "blockId": 1,
+  "question": "Если U – универсальное множество, A={a,b,c,d,e}, B={a,b,c}, C={b,c,d,f,g} подмножество универсального множества U, то найти множество (A \\ B) ∩ C.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{d}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{a,b,c}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "Ø",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{a,b,c,d,e}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{b,c,d,f,g}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 16,
+  "blockId": 1,
+  "question": "A – множество натуральных чисел, не превосходящих 30 и кратных 3. |A| = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "10",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "11",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "12",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 17,
+  "blockId": 1,
+  "question": "A – множество натуральных чисел, не превосходящих 15 и кратных 3. |A| = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "5",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "3",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 18,
+  "blockId": 1,
+  "question": "A – множество натуральных четных чисел, не превосходящих 12. |A| = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "6",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "8",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 19,
+  "blockId": 1,
+  "question": "A = {1; \\f{1}{2}}, B = {2;4;6}. Найти A × B",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{(1;2),(1;4),(1;6),(\\f{1}{2};2),(\\f{1}{2};4),(\\f{1}{2};6)}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{\\f{1}{2};1;2;4;6}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{(1;2);(\\f{1}{2};4);(\\f{1}{3};6)}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{∅}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{(2;1),(4;1),(6;1)}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 20,
+  "blockId": 1,
+  "question": "A = {1;3,5}, B = {2;4;6}. |A × B| = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "9",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "3",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 21,
+  "blockId": 1,
+  "question": "A = {a;b,c,d}, B = {2;4;6}. |A × B| = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "12",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "10",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "11",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 22,
+  "blockId": 1,
+  "question": "A = {a;b,c,d}, B = {α;β;γ,δ}. |A × B| = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "16",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "12",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "20",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 23,
+  "blockId": 1,
+  "question": "A = {a;b,c,d}, B = {0;1,−1}. |A × B| = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "12",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "16",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "6",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 24,
+  "blockId": 1,
+  "question": "B – множество натуральных чисел, не превосходящих 20 и кратных 2. |B| = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "10",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "12",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "11",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 25,
+  "blockId": 1,
+  "question": "B – множество натуральных чисел, не превосходящих 21 и кратных 3. |B| = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "7",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "3",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 26,
+  "blockId": 1,
+  "question": "B – множество натуральных четных чисел, не превосходящих 16. |B| = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "8",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "5",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 27,
+  "blockId": 1,
+  "question": "A = {1; \\f{1}{3}}, B = {3;5;7}. Найти A × B",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{(1;3),(1;5),(1;7),(\\f{1}{3};3),(\\f{1}{3};5),(\\f{1}{3};7)}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{\\f{1}{3};1;3;5;7}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{(1;3);(\\f{1}{3};5);(\\f{1}{3};7)}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{∅}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{(3;1),(5;1),(7;1)}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 28,
+  "blockId": 1,
+  "question": "Для множеств A и B любое подмножество множества A × B называется... отношением",
+  "answers": [
+   {
+    "id": "a",
+    "text": "бинарным",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "эквивалентным",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "порядковым",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "унарным",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "инверсионным",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 29,
+  "blockId": 1,
+  "question": "А = {1;2} В = {2;3}, ВхА=?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{(2;1);(2;2);(3;1);(3;2)}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{(1;2);(1;1);(2;1);(2;2)}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{(1;2);(1;3);(2;2);(2;3)}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{(2;3);(2;2);(3;2);(3;3)}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{(1;1);(1;2);(2;2);(3;3)}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 30,
+  "blockId": 1,
+  "question": "А = {3;5} В = {4;6}, АхВ=?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{(3;4);(3;6);(5;4);(5;6)}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{(4;3);(4;5);(6;3);(6;5)}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{(3;3);(3;4);(4;3);(4;6)}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{(4;3);(4;4);(6;3);(6;6)}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{(4;5);(6;5);(6;3);(4;3)}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 31,
+  "blockId": 1,
+  "question": "А = {1;2} В = {2;3}, АхВ=?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{(1;2);(1;3);(2;2);(2;3)}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{(2;1);(2;2);(3;1);(3;2)}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{(1;2);(1;1);(2;1);(2;2)}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{(2;3);(2;2);(3;2);(3;3)}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{(1;1);(1;2);(2;2);(3;3)}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 32,
+  "blockId": 1,
+  "question": "Если B = {3, 4,5,6}, C = {4, 5, 6, 7, 8}, то найти B ∪ C",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{3, 4, 5, 6, 7, 8}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{3, 4, 5}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{4}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "Ø",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{4, 5, 6, 7, 8}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 33,
+  "blockId": 1,
+  "question": "Если B = {3, 4,5,6}, C = {4, 5, 6, 7, 8}, то найти B ∩ C",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{4,5,6}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{3, 4, 5}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{4, 5, 6, 7, 8}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "Ø",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{3, 4, 5, 6, 7, 8}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 34,
+  "blockId": 1,
+  "question": "Если A = {1;2;3}; B = {2;3;4;}; C = {1}, то выберите множество C?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "A\\B",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "A ∩ B",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "B\\A",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "A ∪ B",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "B ∪ A",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 35,
+  "blockId": 1,
+  "question": "Если A = {1;2;3}; B = {2;3;4;}; C = {1;2;3;4}, то выберите множество C?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "A ∪ B",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "A ∩ B",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "A\\B",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "B\\A",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "B ∪ A",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 36,
+  "blockId": 1,
+  "question": "Если A = {1;2;3}; B = {2;3;4;}; C = {2;3}, то выберите множество C?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "A ∩ B",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "A\\B",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "B\\A",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "A ∪ B",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "B ∪ A",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 37,
+  "blockId": 1,
+  "question": "Найти декартово произведение А={2; 4; 6} и В={1;3}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{(2;1),(2;3),(4;1),(4;3),(6;1),(6;3)}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{1,2,3,4,6}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{21,21,41,43,61,63}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{{2;1},{2;3},{4;1},{4;3},{6;1},{6;3}}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "Ø",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 38,
+  "blockId": 1,
+  "question": "Записать декартово произведение множеств A={3,4}, B={5,6}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{(3, 5), (3, 6), (4, 5), (4, 6)}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{(3, 3), (3, 5), (3, 6), (4, 4), (4, 5), (4, 6)}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{15,16,18, 24}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{9, 15, 18, 16, 20, 24, 25, 36}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{3, 4, 5, 6}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 39,
+  "blockId": 1,
+  "question": "A_{n}^{m} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q39a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q39b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q39c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q39d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q39e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 40,
+  "blockId": 1,
+  "question": "C_{n}^{m} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q40a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q40b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q40c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q40d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q40e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 41,
+  "blockId": 1,
+  "question": "P_{n} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q41a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q41b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q41c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q41d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q41e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 42,
+  "blockId": 1,
+  "question": "\\t{A}_{n}^{m} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q42a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q42b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q42c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q42d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q42e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 43,
+  "blockId": 1,
+  "question": "\\t{C}_{n}^{m} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q43a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q43b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q43c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q43d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q43e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 44,
+  "blockId": 1,
+  "question": "P_{m_{1},…,m_{k}}^{n} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q44a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q44b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q44c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q44d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q44e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 45,
+  "blockId": 1,
+  "question": "Сколькими способами из 7 документов можно выбрать 3?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "35",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "7!",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "(7-3)!",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "3!",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "350",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 46,
+  "blockId": 1,
+  "question": "Сколько трехзначных чисел можно составить из четырех цифр 3,4,5,7?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "64",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "6!",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "28",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "16",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "36",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 47,
+  "blockId": 1,
+  "question": "Сколько всего пятизначных чисел?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "90 000",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "900 000",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "990 000",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "99 000",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "9000",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 48,
+  "blockId": 1,
+  "question": "В слове повторяются буквы: а – 4 раза, б – 4 раза, в – 2 раза и г – 2 раза, слово состоит из 12 букв. Сколько слов из 12 букв можно написать этими буквами?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "207900",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "27900",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "7900",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "20900",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "20790",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 49,
+  "blockId": 1,
+  "question": "P_{n} = n!",
+  "answers": [
+   {
+    "id": "a",
+    "text": "число всех перестановки",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "число всех сочетаний",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "число всех размещений",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "число повторяющихся размещений",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "n!",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 50,
+  "blockId": 1,
+  "question": "A_{n}^{m} = \\f{n!}{(n−m)!}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "число всех размещений",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "число всех сочетаний",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "число всех перестановки",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "число повторяющихся размещений",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "n!",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 51,
+  "blockId": 2,
+  "question": "C_{n}^{m} = \\f{n!}{m!(n−m)!}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "число всех сочетаний",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "число всех размещений",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "число всех перестановки",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "число повторяющихся размещений",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "n!",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 52,
+  "blockId": 2,
+  "question": "P_{m_{1},m_{2},…,m_{k}}^{n} = \\f{n!}{m_{1}!m_{2}!..m_{k}!}.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "число повторяющихся перестановки",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "число повторяющихся размещений",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "число всех сочетаний",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "число повторяющихся сочетаний",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "число всех перестановки",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 53,
+  "blockId": 2,
+  "question": "\\t{A}_{n}^{m} = n^{m}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "число повторяющихся размещений",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "число всех размещений",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "число повторяющихся сочетаний",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "число всех перестановки",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "число повторяющихся перестановки",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 54,
+  "blockId": 2,
+  "question": "\\t{C}_{n}^{m} = C_{n+m−1}^{m} = \\f{(n+m−1)!}{m!(n−1)!}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "число повторяющихся сочетаний",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "число повторяющихся перестановки",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "число повторяющихся размещений",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "число всех сочетаний",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "число всех перестановки",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 55,
+  "blockId": 2,
+  "question": "Показать равновесную формулу:",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q55a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q55b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q55c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q55d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q55e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 56,
+  "blockId": 2,
+  "question": "Показать равновесную формулу:",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q56a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q56b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q56c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q56d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q56e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 57,
+  "blockId": 2,
+  "question": "Показать равновесную формулу:",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q57a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q57b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q57c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q57d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q57e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 58,
+  "blockId": 2,
+  "question": "Показать равновесную формулу:",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q58a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q58b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q58c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q58d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q58e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 59,
+  "blockId": 2,
+  "question": "Для дизъюнкции закон де Моргана записывается следующим образом:",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q59a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q59b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q59c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q59d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q59e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 60,
+  "blockId": 2,
+  "question": "Для конъюнкции закон де Моргана записывается следующим образом:",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q60a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q60b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q60c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q60d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q60e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 61,
+  "blockId": 2,
+  "question": "Показать равновесную формулу:",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q61a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q61b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q61c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q61d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q61e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 62,
+  "blockId": 2,
+  "question": "Комбинация, состоящие из одних и тех же n различных элементов и отличающиеся только порядком их расположения называют...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "перестановками",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "размещениями",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "сочетаниями",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "повторяющееся размещениями",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "неповторяющееся размещениями",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 63,
+  "blockId": 2,
+  "question": "Комбинация, составленные из n различных элементов по m элементов, которые отличаются либо составом элементов, либо их порядком называют...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "размещениями",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "перестановками",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "сочетаниями",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "повторяющееся размещениями",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "неповторяющееся размещениями",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 64,
+  "blockId": 2,
+  "question": "Комбинация, составленные из n различных элементов по m элементов, которые отличаются хотя бы одним элементом называют...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "сочетаниями",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "перестановками",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "размещениями",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "повторяющееся размещениями",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "неповторяющееся размещениями",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 65,
+  "blockId": 2,
+  "question": "Перепишите данное предложение, используя конъюнкции или дизъюнкции, не меняя его смысла: «Квадратное уравнение не может иметь более двух корней».",
+  "answers": [
+   {
+    "id": "a",
+    "text": "квадратное уравнение имеет один или 2 корня",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "квадратное уравнение не имеет 2 или 3 корней",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "квадратное уравнение имеет 2 и 3 корня",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "квадратное уравнение не имеет 3 корней",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "квадратное уравнение имеет один и 2 корня",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 66,
+  "blockId": 2,
+  "question": "Дан предикат Q(x) — «x — простое число». Какое из этих высказываний верно?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "Q(7)",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "Q(12)",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "Q(4)",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "Q(0)",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "Q(6)",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 67,
+  "blockId": 2,
+  "question": "При каком значении x высказывание «Противоположные стороны четырехугольника равны» верно?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "некоторые",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "все",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "любой",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "два",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "x не имеет значения",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 68,
+  "blockId": 2,
+  "question": "Замените следующее высказывание равновесной дизъюнкцией: x+3|>3.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q68a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q68b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q68c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q68d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q68e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 69,
+  "blockId": 2,
+  "question": "Замените следующее высказывание равновесной дизъюнкцией: x^{2}-5x+6=0.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q69a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q69b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q69c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q69d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q69e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 70,
+  "blockId": 2,
+  "question": "\\t{A}_{6}^{2} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "36",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "25",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "49",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "32",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "45",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 71,
+  "blockId": 2,
+  "question": "\\t{A}_{2}^{2} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "4",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "3",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 72,
+  "blockId": 2,
+  "question": "\\t{C}_{3}^{4} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "15",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "12",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "16",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 73,
+  "blockId": 2,
+  "question": "\\t{C}_{3}^{5} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "21",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "15",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "42",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "25",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 74,
+  "blockId": 2,
+  "question": "\\t{C}_{4}^{3} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "20",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "15",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "12",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "9",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 75,
+  "blockId": 2,
+  "question": "\\t{C}_{5}^{4} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "70",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "35",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "20",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "25",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 76,
+  "blockId": 2,
+  "question": "\\t{C}_{6}^{4} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "126",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "15",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "24",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "120",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "720",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 77,
+  "blockId": 2,
+  "question": "Показать дизъюнктивную нормальную форму",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q77a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q77b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q77c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q77d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q77e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 78,
+  "blockId": 2,
+  "question": "Показать конъюнктивную нормальную форму",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q78a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q78b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q78c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q78d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q78e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 79,
+  "blockId": 2,
+  "question": "Простая цепь ...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "цепь без повторяющейся вершины",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "путь без повторяющихся ребер",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "цикл, у которого начальная и конечная вершины совпадают",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "цикл, в котором ребра не повторяются",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "несвязанный граф",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 80,
+  "blockId": 2,
+  "question": "Цикл Эйлера - ...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "цикл, в котором ребра не повторяются",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "цепь без повторяющейся вершины",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "путь без повторяющихся ребер",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "цикл, у которого начальная и конечная вершины совпадают",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "несвязанный граф",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 81,
+  "blockId": 2,
+  "question": "Восьмая строка треугольника Паскаля имеет вид: 1 7 21 35 35 21 7 1. Девятая строка имеет вид: … .",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1 8 28 56 70 56 28 8 1",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "8 28 56 70 56 28 8",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1 7 147 735 1225 735 147 7 1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "1 7 8 28 56 70 56 28 8 7 1",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "8 28 76 90 76 28 8",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 82,
+  "blockId": 2,
+  "question": "Девятая строка треугольника Паскаля имеет вид: 1 8 28 56 70 56 28 8 1. Десятая строка имеет вид: … .",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1 9 36 84 126 126 84 36 9 1",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "9 36 84 126 126 84 36 9",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1 8 36 94 146 146 94 36 8 1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "1 8 9 36 84 126 126 84 36 9 8 1",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "9 36 74 146 146 74 36 9",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 83,
+  "blockId": 2,
+  "question": "Найдите коэффициент при a^{7} после раскрытия скобок в выражении (a+3)^{11}.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "26730",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "18678",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "19940",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "28542",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "32564",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 84,
+  "blockId": 2,
+  "question": "Найдите коэффициент при a^{3}b^{5} после раскрытия скобок в выражении (a+b)^{8}.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "56",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "28",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "70",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "36",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "84",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 85,
+  "blockId": 2,
+  "question": "Найти коэффициент при x^{7} в выражении (2x+3)^{12}.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "31104",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "28346",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "34248",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "26730",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "18940",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 86,
+  "blockId": 2,
+  "question": "Найти коэффициент при x^{10} в выражении (2x+3)^{12}.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "608256",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "628346",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "534248",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "726730",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "518940",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 87,
+  "blockId": 2,
+  "question": "C_{5}^{4} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "5",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "20",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "120",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 88,
+  "blockId": 2,
+  "question": "P_{5} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "120",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "148",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "210",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "350",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "232",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 89,
+  "blockId": 2,
+  "question": "A_{4}^{4} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "24",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "16",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "0",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 90,
+  "blockId": 2,
+  "question": "C_{7}^{5} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "21",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "10",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "25",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "120",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "0",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 91,
+  "blockId": 2,
+  "question": "A_{2}^{2} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "10",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "25",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "0",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 92,
+  "blockId": 2,
+  "question": "C_{7}^{4} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "35",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "11",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "30",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "720",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "1",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 93,
+  "blockId": 2,
+  "question": "По таблице истинности формулы найдите ее СКНФ",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q93a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q93b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q93c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q93d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q93e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "table": {
+    "head": [
+     "x",
+     "y",
+     "F"
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": 94,
+  "blockId": 2,
+  "question": "По таблице истинности формулы найдите ее СДНФ",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q94a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q94b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q94c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q94d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q94e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "table": {
+    "head": [
+     "x",
+     "y",
+     "F"
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": 95,
+  "blockId": 2,
+  "question": "По таблице истинности формулы найдите ее СКНФ",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q95a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q95b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q95c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q95d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q95e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "table": {
+    "head": [
+     "x",
+     "y",
+     "F"
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": 96,
+  "blockId": 2,
+  "question": "По таблице истинности формулы найдите ее СДНФ",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q96a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q96b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q96c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q96d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q96e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "table": {
+    "head": [
+     "x",
+     "y",
+     "F"
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": 97,
+  "blockId": 2,
+  "question": "По таблице истинности формулы найдите ее СДНФ",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q97a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q97b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q97c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q97d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q97e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "table": {
+    "head": [
+     "x",
+     "y",
+     "F"
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": 98,
+  "blockId": 2,
+  "question": "По таблице истинности формулы найдите ее СКНФ",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q98a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q98b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q98c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q98d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q98e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "table": {
+    "head": [
+     "x",
+     "y",
+     "F"
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": 99,
+  "blockId": 2,
+  "question": "P_{1,2,3}^{6} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "60",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "48",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "120",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "36",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "12",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 100,
+  "blockId": 2,
+  "question": "P_{2,2,3}^{7} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "210",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "120",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "150",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "49",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "196",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 101,
+  "blockId": 3,
+  "question": "P_{2,3}^{5} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "10",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "25",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "125",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "120",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "12",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 102,
+  "blockId": 3,
+  "question": "P_{3,3}^{6} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "20",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "12",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "36",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "54",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 103,
+  "blockId": 3,
+  "question": "Сколько слов можно получить, переставляя буквы слова «граф»?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "24",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "40",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "256",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "64",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "10",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 104,
+  "blockId": 3,
+  "question": "Сколько слов можно получить, переставляя буквы слова «Логика»?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "720",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "524",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "630",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "810",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "456",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 105,
+  "blockId": 3,
+  "question": "Сколько слов можно получить, переставляя буквы слова «математика»?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "151200",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "15120",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "10!",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "10^{10}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "1512",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 106,
+  "blockId": 3,
+  "question": "Сколько слов можно получить, переставляя буквы слова «алгоритм»?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "40320",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "4032",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "80",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "100",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "1000",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 107,
+  "blockId": 3,
+  "question": "Сколько слов можно получить, переставляя буквы слова «Бағдарлама»?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "151200",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "15120",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "10!",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "10^{10}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "1512",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 108,
+  "blockId": 3,
+  "question": "Сколько слов можно получить, переставляя буквы слова «Интеллект»?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "45360",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "40320",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "4032",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "10000",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "54115",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 109,
+  "blockId": 3,
+  "question": "Сколько трехзначных чисел можно написать с помощью цифр 3 и 6?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "8",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "7",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 110,
+  "blockId": 3,
+  "question": "Сколько трехзначных чисел можно написать с помощью цифр 1, 2 и 3?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "27",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "25",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "16",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "24",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 111,
+  "blockId": 3,
+  "question": "Сколько двузначных чисел можно написать с помощью цифр 2, 3 и 4?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "9",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "10",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 112,
+  "blockId": 3,
+  "question": "Сколько двузначных чисел можно написать с помощью цифр 2, 4, 6, 8?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "16",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "24",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "25",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "20",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "21",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 113,
+  "blockId": 3,
+  "question": "Сколько пятизначных чисел можно написать с помощью цифр 1, 1, 2, 3, 3?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "30",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "120",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "24",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "50",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "10",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 114,
+  "blockId": 3,
+  "question": "Сколько пятизначных чисел можно написать с помощью цифр 3, 3, 3, 8, 8?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "10",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "11",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "7",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 115,
+  "blockId": 3,
+  "question": "C_{4}^{2} − A_{3}^{1} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "3",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "-3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "1",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 116,
+  "blockId": 3,
+  "question": "P_{3} − P_{1,5}^{6} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "0",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "-1",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "-2",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 117,
+  "blockId": 3,
+  "question": "Имеется 5 компьютеров и 4 потребителя (пользователя). Сколькими способами можно разместить клиенты на компьютерах? К каждому из потребителей компьютер должен дотянуться.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "120",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "10!",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "130",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "140",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "7!",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 118,
+  "blockId": 3,
+  "question": "Сколькими способами можно разместить 4 документа в 25 местах?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "A_{25}^{4}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "A_{4}^{25}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "C_{25}^{4}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "C_{5}^{4}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "A_{5}^{4}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 119,
+  "blockId": 3,
+  "question": "Студентам предстоит сдать 4 экзамена за 8 дней. Сколькими способами это можно сделать?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "8!/4!",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "840",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1680",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "8!",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "64",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 120,
+  "blockId": 3,
+  "question": "\\t{A}_{4}^{2} − P_{2,4}^{6} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "-1",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "-3",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "0",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 121,
+  "blockId": 3,
+  "question": "A_{4}^{2} − P_{2,4}^{6} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "-3",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "1",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 122,
+  "blockId": 3,
+  "question": "A_{4}^{2} − \\t{A}_{4}^{2} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "-4",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "-10",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "10",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "9",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 123,
+  "blockId": 3,
+  "question": "A_{4}^{2} − \\t{A}_{2}^{4} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "-4",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "-10",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "9",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 124,
+  "blockId": 3,
+  "question": "C_{4}^{2} − \\t{A}_{2}^{4} = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "-10",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "10",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "-4",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "0",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 125,
+  "blockId": 3,
+  "question": "Связанное повествовательное предложение, о котором можно сказать, что оно истинно или ложно называется ...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "высказыванием",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "множеством",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "подмножеством",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "предикатом",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "квантором",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 126,
+  "blockId": 3,
+  "question": "Высказывание, состоящее только из одного утверждения, называется...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "простым",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "сложным",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "истинным",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "ложным",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "квантором",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 127,
+  "blockId": 3,
+  "question": "Высказывание, которое можно разделить на несколько высказываний, называется...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "сложным",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "простым",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "ложным",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "квантором",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "истинным",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 128,
+  "blockId": 3,
+  "question": "Показать простые высказывания\n1. 8 марта-Женский праздник\n2. если число делится на 6, оно делится и на 4\n3. если сегодня суббота, то завтра воскресенье\n4. любое число делится на 3",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1,4",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "1,2",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1,3",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2,3",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "2,4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 129,
+  "blockId": 3,
+  "question": "Показать сложные высказывания\n1. 8 марта-Женский праздник\n2. если число делится на 6, то оно делится и на 4\n3. если сегодня суббота, то завтра воскресенье\n4. любое число делится на 3",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2,3",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "2,4",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1,2",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "1,4",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "1,3",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 130,
+  "blockId": 3,
+  "question": "Сколькими способами три человека могут сесть на скамейку?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "6",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "9",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 131,
+  "blockId": 3,
+  "question": "Сколькими способами можно выбрать 4 документа из 7 документов?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "35",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "28",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "45",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "14",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "52",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 132,
+  "blockId": 3,
+  "question": "Сколько трехзначных чисел можно составить из четырех цифр 2,3,5,6?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "64",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "58",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "82",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "94",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "48",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 133,
+  "blockId": 3,
+  "question": "Даны буквы п, ы, ш, а, к. Сколько разных слов можно написать этими 5 буквами?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "120",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "158",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "282",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "224",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "176",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 134,
+  "blockId": 3,
+  "question": "Определите операцию алгебры логики, заданную таблицей истинности",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q134a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q134b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q134c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q134d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q134e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "table": {
+    "head": [
+     "a",
+     "b",
+     "c"
+    ],
+    "rows": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": 135,
+  "blockId": 3,
+  "question": "Определите операцию алгебры логики, заданную таблицей истинности",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q135a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q135b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q135c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q135d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q135e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "table": {
+    "head": [
+     "a",
+     "b",
+     "c"
+    ],
+    "rows": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": 136,
+  "blockId": 3,
+  "question": "Определите операцию алгебры логики, заданную таблицей истинности",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q136a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q136b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q136c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q136d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q136e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "table": {
+    "head": [
+     "a",
+     "b",
+     "c"
+    ],
+    "rows": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": 137,
+  "blockId": 3,
+  "question": "Определите операцию алгебры логики, заданную таблицей истинности",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q137a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q137b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q137c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q137d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q137e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "table": {
+    "head": [
+     "a",
+     "b",
+     "c"
+    ],
+    "rows": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": 138,
+  "blockId": 3,
+  "question": "Если формула содержит 3 высказывания, то сколько строк будет иметь таблица истинности?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "8",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "1",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 139,
+  "blockId": 3,
+  "question": "Если формула содержит 2 высказывания, то сколько строк будет иметь таблица истинности?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "4",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "1",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 140,
+  "blockId": 3,
+  "question": "Если формула содержит 4 высказывания, то сколько строк будет иметь таблица истинности?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "16",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "1",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 141,
+  "blockId": 3,
+  "question": "Если x=1, y=1, z=0, найдите логическое значение формулы ¬(хΛу)V¬z",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "-1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "0,5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "-0,5",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 142,
+  "blockId": 3,
+  "question": "Если x=1, y=1, z=1, найдите логическое значение формулы ¬(хΛу)V¬z",
+  "answers": [
+   {
+    "id": "a",
+    "text": "0",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "-1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "0,5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "-0,5",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 143,
+  "blockId": 3,
+  "question": "Формула считается тождественно-истинной, если формула...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "принимает значение 1 во всех своих значениях",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "принимает значение 0 во всех своих значениях",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "принимает только значения 0 и 1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "ложна",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "не истинна",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 144,
+  "blockId": 3,
+  "question": "Формула считается тождественно-ложной, если формула...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "принимает значение 0 во всех своих значениях",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "принимает значение 1 во всех своих значениях",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "принимает только значения 0 и 1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "не ложный",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "истинна",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 145,
+  "blockId": 3,
+  "question": "Найдите пересечение множеств A×B и B×A, если A = {2;3;5}, B = {-2;3}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{(3;3)}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{(2;3)}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{(3;5)}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{(-2;3)}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{(3;-2)}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 146,
+  "blockId": 3,
+  "question": "Найдите пересечение множеств A×B и B×A, если A = {-1;2}, B = {0;2;4}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "{(2;2)}",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "{(2;4)}",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "{(-1;4)}",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "{(2;-1)}",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "{(4;2)}",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 147,
+  "blockId": 3,
+  "question": "Решить уравнение. 5!х=8!",
+  "answers": [
+   {
+    "id": "a",
+    "text": "336",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "300",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "324",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "342",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "363",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 148,
+  "blockId": 3,
+  "question": "Решить уравнение. N!=3(N-1)!",
+  "answers": [
+   {
+    "id": "a",
+    "text": "3",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "6",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 149,
+  "blockId": 3,
+  "question": "Сколько четырехзначных чисел можно составить из цифр 1, 5, 8, 9 так, чтобы в них были все цифры?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "24",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "36",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "28",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "14",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "35",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 150,
+  "blockId": 3,
+  "question": "Сколько четырехзначных чисел можно составить из цифр 1, 3, 5, 0 так, чтобы в них были все цифры?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "18",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "14",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "28",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "24",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "36",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 151,
+  "blockId": 4,
+  "question": "На круге отмечено 8 разных точек. Сколько хорд можно провести так, чтобы их вершины были этими точками?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "28",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "32",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "36",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "24",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "18",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 152,
+  "blockId": 4,
+  "question": "На круге отмечено 8 разных точек. Сколько хорд можно провести так, чтобы их вершины были этими точками?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "66",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "54",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "62",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "38",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "18",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 153,
+  "blockId": 4,
+  "question": "На парковке 9 свободных мест. Сколькими способами можно разместить в этих местах 4 автомобиля?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "3024",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "2640",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "15120",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "432",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "2160",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 154,
+  "blockId": 4,
+  "question": "В группе 20 студентов. Сколькими способами можно собрать из них трех дежурных?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1140",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "2640",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "2350",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "1620",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "2160",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 155,
+  "blockId": 4,
+  "question": "Сколькими способами можно разместить 8 пассажиров в трех вагонах?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "6521",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "2640",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "5430",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "6342",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "5260",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 156,
+  "blockId": 4,
+  "question": "Сколько трехзначных чисел можно составить из четырех цифр 3,4,5,7?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "64",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "26",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "58",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "42",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "52",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 157,
+  "blockId": 4,
+  "question": "Сколько существует треугольников, длины сторон которых могут принимать одно из значений 4, 5, 6, 7?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "20",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "26",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "14",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "18",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "32",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 158,
+  "blockId": 4,
+  "question": "Сколько различных трехзначных чисел можно записать, используя цифры 1, 2, 3?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "27",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "22",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "14",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "18",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "30",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 159,
+  "blockId": 4,
+  "question": "Сколькими способами можно нанизать 4 зеленых, 5 синих и 6 красных бусин?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "630630",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "289620",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "589456",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "468750",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "592432",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 160,
+  "blockId": 4,
+  "question": "В лифт восьмиэтажного дома вошли 5 пассажиров. Сколькими способами пассажиры могут выйти с каждого этажа начиная со второго?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "16807",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "12420",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "15642",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "14326",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "11954",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 161,
+  "blockId": 4,
+  "question": "Сколько можно построить различных прямоугольных параллелепипедов, каждая грань которых является целым числом от 1 до 10?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "220",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "182",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "341",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "164",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "245",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 162,
+  "blockId": 4,
+  "question": "Упростить. {{img:q162s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q162a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q162b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q162c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q162d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q162e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 163,
+  "blockId": 4,
+  "question": "Упростить. {{img:q163s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q163a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q163b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q163c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q163d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q163e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 164,
+  "blockId": 4,
+  "question": "Упростить. {{img:q164s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q164a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q164b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q164c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q164d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q164e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 165,
+  "blockId": 4,
+  "question": "Упростить. {{img:q165s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q165a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q165b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q165c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q165d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q165e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 166,
+  "blockId": 4,
+  "question": "Упростить. {{img:q166s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q166a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q166b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q166c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q166d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q166e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 167,
+  "blockId": 4,
+  "question": "Упростить. {{img:q167s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q167a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q167b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q167c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q167d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q167e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 168,
+  "blockId": 4,
+  "question": "Упростить. {{img:q168s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q168a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q168b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q168c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q168d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q168e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 169,
+  "blockId": 4,
+  "question": "Упростить. {{img:q169s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q169a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q169b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q169c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q169d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q169e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 170,
+  "blockId": 4,
+  "question": "Упростить. {{img:q170s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q170a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q170b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q170c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q170d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q170e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 171,
+  "blockId": 4,
+  "question": "Упростить. {{img:q171s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q171a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q171b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q171c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q171d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q171e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 172,
+  "blockId": 4,
+  "question": "Упростить. {{img:q172s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q172a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q172b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q172c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q172d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q172e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 173,
+  "blockId": 4,
+  "question": "Упростить. {{img:q173s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q173a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q173b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q173c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q173d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q173e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 174,
+  "blockId": 4,
+  "question": "Упростить. {{img:q174s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q174a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q174b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q174c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q174d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q174e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 175,
+  "blockId": 4,
+  "question": "Упростить. {{img:q175s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q175a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q175b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q175c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q175d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q175e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 176,
+  "blockId": 4,
+  "question": "Упростить. {{img:q176s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q176a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q176b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q176c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q176d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q176e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 177,
+  "blockId": 4,
+  "question": "Упростить. {{img:q177s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q177a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q177b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q177c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q177d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q177e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 178,
+  "blockId": 4,
+  "question": "Упростить. {{img:q178s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q178a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q178b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q178c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q178d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q178e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 179,
+  "blockId": 4,
+  "question": "Решить уранение. {{img:q179s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q179a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q179b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q179c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q179d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q179e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 180,
+  "blockId": 4,
+  "question": "Решить уранение. {{img:q180s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q180a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q180b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q180c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q180d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q180e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 181,
+  "blockId": 4,
+  "question": "Решить уранение. {{img:q181s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q181a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q181b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q181c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q181d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q181e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 182,
+  "blockId": 4,
+  "question": "Решить уранение. {{img:q182s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q182a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q182b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q182c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q182d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q182e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 183,
+  "blockId": 4,
+  "question": "Решить уранение. {{img:q183s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q183a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q183b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q183c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q183d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q183e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 184,
+  "blockId": 4,
+  "question": "Даны два высказывания: 1) «6 делится на 2»; 2) «6 делится на 3». Использовать операцию конъюнкция",
+  "answers": [
+   {
+    "id": "a",
+    "text": "«6 делится на 2 и 6 делится на 3»",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "«6 делится на 2 или 6 делится на 3»",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "«6 делится на 2»",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "«6 делится на 3»",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "«6 делится на 2 и не делится на 3»",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 185,
+  "blockId": 4,
+  "question": "Даны два высказывания: 1) «Завтра будет снег»; 2) «Снега не будет». Использовать операцию дизъюнкция",
+  "answers": [
+   {
+    "id": "a",
+    "text": "«Завтра будет снег или снега не будет»",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "«Завтра будет снег и не будет снега»",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "«Завтра пойдет снег»",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "«Завтра не будет снега»",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "«Завтра пойдет дождь»",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 186,
+  "blockId": 4,
+  "question": "Для дизъюнкции закон де Моргана записывается следующим образом",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q186a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q186b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q186c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q186d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q186e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 187,
+  "blockId": 4,
+  "question": "Для конъюнкции закон де Моргана записывается следующим образом",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q187a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q187b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q187c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q187d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q187e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 188,
+  "blockId": 4,
+  "question": "Предикат это...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "переменные предложения",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "тавтология или закон логики",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "предложения без переменных",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "формула, равная противоречию или ложности",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "простое утверждение",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 189,
+  "blockId": 4,
+  "question": "Бинарный предикат это...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "Р (a_{1}, a_{2},…,a_{n}) – n – арный предикат при n=2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "Р (a_{1}, a_{2},…,a_{n}) – n – арный предикат при n=3.",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "Р (a_{1}, a_{2},…,a_{n}) – n – арный предикат при n=1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "Р (a_{1}, a_{2},…,a_{n}) – n – арный предикат при n=0",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "Р (a_{1}, a_{2},…,a_{n}) – n – арный предикат при n= -1",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 190,
+  "blockId": 4,
+  "question": "х + у= 3. Предикат сколькоместный ?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "двухместный",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "одноместный",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "n местный",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "трехместный",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "четырехместный",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 191,
+  "blockId": 4,
+  "question": "Определите трехместный предикат.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "y/x+z+sinx<0",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "x>1",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "x>y",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "xy=10",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "xy-1<0",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 192,
+  "blockId": 4,
+  "question": "Определите одноместный предикат.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "x>1",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "y/x+z+sinx<0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "x>y",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "xy=10",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "xy-1<0",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 193,
+  "blockId": 4,
+  "question": "Простое конъюнкция это - ...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "конъюнкция высказываний или их отрицаний",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "дизъюнкция высказываний или их отрицаний",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "конъюнкция или дизъюнкция высказываний",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "конъюнкция и дизъюнкция отрицаний высказываний",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "конъюнкция и дизъюнкция высказываний",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 194,
+  "blockId": 4,
+  "question": "Простое дизъюнкция это - ...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "дизъюнкция высказываний или их отрицаний",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "конъюнкция высказываний или их отрицаний",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "конъюнкция или дизъюнкция высказываний",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "конъюнкция и дизъюнкция отрицаний высказываний",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "конъюнкция и дизъюнкция высказываний",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 195,
+  "blockId": 4,
+  "question": "Конъюнктивная нормальная форма (КНФ) это - ...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "связь простых дизъюнкций с помощью конъюнкции",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "связь простых конъюнкций с помощью дизъюнкции",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "отрицание высказываний конъюнкции",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "конъюнкции и дизъюнкции высказываний",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "конъюнкция или дизъюнкция высказывании",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 196,
+  "blockId": 4,
+  "question": "Дизъюнктивная нормальная форма (ДНФ) это - ...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "связь простых конъюнкций с помощью дизъюнкции",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "связь простых дизъюнкций с помощью конъюнкции",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "отрицание высказываний конъюнкции",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "конъюнкции и дизъюнкции высказываний",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "конъюнкция или дизъюнкция высказывании",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 197,
+  "blockId": 4,
+  "question": "Совершенная дизъюнктивная нормальная форма (СДНФ) это - ...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "обязательно наличие ДНФ каждого высказывания",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "обязательное наличие КНФ каждого высказывания",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "отрицание высказываний конъюнкции",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "конъюнкции и дизъюнкции высказываний",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "конъюнкция или дизъюнкция высказывании",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 198,
+  "blockId": 4,
+  "question": "Совершенная конъюнктивная нормальная форма (СКНФ) это - ...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "обязательное наличие КНФ каждого высказывания",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "обязательно наличие ДНФ каждого высказывания",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "отрицание высказываний конъюнкции",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "конъюнкции и дизъюнкции высказываний",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "конъюнкция или дизъюнкция высказывании",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 199,
+  "blockId": 4,
+  "question": "По приведенной ниже СКНФ найдите СДНФ формулы. {{img:q199s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q199a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q199b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q199c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q199d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q199e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 200,
+  "blockId": 4,
+  "question": "По приведенной ниже СДНФ найдите СКНФ формулы. {{img:q200s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q200a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q200b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q200c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q200d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q200e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 201,
+  "blockId": 5,
+  "question": "По приведенной ниже СДНФ найдите СКНФ формулы. {{img:q201s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q201a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q201b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q201c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q201d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q201e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 202,
+  "blockId": 5,
+  "question": "По приведенной ниже СКНФ найдите СДНФ формулы. {{img:q202s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q202a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q202b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q202c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q202d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q202e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 203,
+  "blockId": 5,
+  "question": "По приведенной ниже СКНФ найдите СДНФ формулы: {{img:q203s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q203a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q203b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q203c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q203d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q203e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 204,
+  "blockId": 5,
+  "question": "По приведенной ниже СКНФ найдите СДНФ формулы: {{img:q204s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q204a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q204b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q204c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q204d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q204e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 205,
+  "blockId": 5,
+  "question": "По приведенной ниже СКНФ найдите СДНФ формулы: {{img:q205s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q205a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q205b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q205c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q205d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q205e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 206,
+  "blockId": 5,
+  "question": "По приведенной ниже СКНФ найдите СДНФ формулы: {{img:q206s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q206a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q206b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q206c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q206d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q206e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 207,
+  "blockId": 5,
+  "question": "По приведенной ниже СКНФ найдите СДНФ формулы: {{img:q207s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q207a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q207b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q207c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q207d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q207e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 208,
+  "blockId": 5,
+  "question": "По приведенной ниже СКНФ найдите СДНФ формулы: {{img:q208s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q208a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q208b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q208c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q208d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q208e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 209,
+  "blockId": 5,
+  "question": "Найдите совершенную дизъюнктивную нормальную форму формулы {{img:q209s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q209a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q209b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q209c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q209d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q209e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 210,
+  "blockId": 5,
+  "question": "Найдите совершенную дизъюнктивную нормальную форму формулы {{img:q210s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q210a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q210b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q210c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q210d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q210e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 211,
+  "blockId": 5,
+  "question": "табылмайды»? Как данное предложение пишется с помощью кванторов: «число х не может быть найдено таким образом, что x+10=x»?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q211a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q211b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q211c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q211d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q211e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 212,
+  "blockId": 5,
+  "question": "табылады»? Как данное предложение пишется с помощью кванторов: «найдется число x такое, что x+10=2»?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q212a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q212b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q212c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q212d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q212e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 213,
+  "blockId": 5,
+  "question": "Выразите данное предложение, используя логические символы: «Если противополож- ные стороны четырехугольника равны и параллельны, то этот четырехугольник является параллелограммом».",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q213a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q213b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q213c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q213d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q213e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 214,
+  "blockId": 5,
+  "question": "Сколько петель у графа, заданного матрицей смежности?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "3",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 215,
+  "blockId": 5,
+  "question": "Сколько петель у графа, заданного матрицей смежности?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "4",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "3",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 216,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "5",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 217,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{+} 3 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 218,
+  "blockId": 5,
+  "question": "Если в графе есть маршрут, соединяющий любые две вершины x_{1}, x_{2}, то как называется граф?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "связанный",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "смежный",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "изоморфный",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "мультиграф",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "инцидентный",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 219,
+  "blockId": 5,
+  "question": "Если каждая вершина псевдографа G имеет четную степень, то этот граф...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "имеет Эйлерова цикла",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "имеет Гамильтонова цикла",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "цикла Эйлерова не имеет",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "цикла Гамильтонова не имеет",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "не имеет цикла",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 220,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg 1 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "6",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "3",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 221,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{+} 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "3",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 222,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{−} 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 223,
+  "blockId": 5,
+  "question": "Сколько петель у графа, заданного матрицей смежности?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 224,
+  "blockId": 5,
+  "question": "Сколько петель у графа, заданного матрицей смежности?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 225,
+  "blockId": 5,
+  "question": "Сколько петель у графа, заданного матрицей смежности?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "0",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 226,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{−} 3 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 227,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg 3 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "4",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "3",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 228,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{+} 4 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "3",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 229,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{−} 4 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "4",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "3",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 230,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg 4 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "7",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 231,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{+} 1 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 232,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{−} 1 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "3",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 233,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg 1 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "5",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3|",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 234,
+  "blockId": 5,
+  "question": "Как определяется смежная матрица графа G?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "a_{ij}=1, если (a_{i},a_{j}) ∈ R и a_{ij}=0, если (a_{i},a_{j}) ∉ R",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "a_{ij}=0, если (a_{i},a_{j}) ∈ R и a_{ij}=1, если (a_{i},a_{j}) ∉ R",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "a_{ij}=1, если (a_{i},a_{j}) ∈ R и a_{ij}=−1, если (a_{i},a_{j}) ∉ R",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "a_{ij}=−1, если (a_{i},a_{j}) ∈ R и a_{ij}=0, если (a_{i},a_{j}) ∉ R",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "a_{ij}=−1, если (a_{i},a_{j}) ∈ R и не является петлей и a_{ij}=0, если (a_{i},a_{j}) ∉ R",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 235,
+  "blockId": 5,
+  "question": "Петля графа G – это…",
+  "answers": [
+   {
+    "id": "a",
+    "text": "дуга, соединяющая вершину с самим собой",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "множество дуг, начинающихся из одной вершины и входящих в разные вершины",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "вершина, в которую входят только две дуги",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "сторона, соединяющая две вершины",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "вершина, в который не входит ни одна дуга и не выходит ни одна дуга",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 236,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "5",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 237,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{+} 3 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 238,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{−} 3 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 239,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg 3 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "4",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "2",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 240,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{+} 4 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "4",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "2",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 241,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{−} 4 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "4",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "2",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 242,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg 4 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "8",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 243,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{+} 5 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "4",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "2",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 244,
+  "blockId": 5,
+  "question": "Дана матрица смежности графа. deg_{−} 5 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 245,
+  "blockId": 5,
+  "question": "Дана матрица инцидентности графа. deg 5 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "6",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 246,
+  "blockId": 5,
+  "question": "Дана матрица инцидентности графа. deg_{+} 1 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 247,
+  "blockId": 5,
+  "question": "Дана матрица инцидентности графа. deg_{−} 1 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 248,
+  "blockId": 5,
+  "question": "Дана матрица инцидентности графа. deg_{+} 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 249,
+  "blockId": 5,
+  "question": "Дана матрица инцидентности графа. deg_{−} 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 250,
+  "blockId": 5,
+  "question": "Дана матрица инцидентности графа. deg 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 251,
+  "blockId": 6,
+  "question": "Дана матрица инцидентности графа. deg_{+} 3 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 252,
+  "blockId": 6,
+  "question": "Дана матрица инцидентности графа. deg_{−} 3 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 253,
+  "blockId": 6,
+  "question": "Дана матрица инцидентности графа. deg 3 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 254,
+  "blockId": 6,
+  "question": "Дана матрица инцидентности графа. deg_{−} 4 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 255,
+  "blockId": 6,
+  "question": "Дана матрица инцидентности графа. deg_{+} 4 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "0",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 256,
+  "blockId": 6,
+  "question": "Дана матрица смежности графа. deg_{+} 1 + deg_{−} 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "5",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 257,
+  "blockId": 6,
+  "question": "Дана матрица смежности графа. deg_{+} 1 + deg_{−} 3 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "5",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 258,
+  "blockId": 6,
+  "question": "Дана матрица смежности графа. deg_{+} 1 + deg_{−} 4 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "7",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 259,
+  "blockId": 6,
+  "question": "Дана матрица смежности графа. deg_{+} 1 + deg_{+} 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "6",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 260,
+  "blockId": 6,
+  "question": "Дана матрица смежности графа. deg_{−} 4 + deg_{−} 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "6",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "label": "A(G)"
+  }
+ },
+ {
+  "id": 261,
+  "blockId": 6,
+  "question": "Сколько дуг у полного графа К_{5}?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "10",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "6",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 262,
+  "blockId": 6,
+  "question": "Сколько дуг у полного графа К_{6}?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "15",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "10",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "12",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 263,
+  "blockId": 6,
+  "question": "Сколько дуг у полного графа К_{7}?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "21",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "14",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "20",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "15",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 264,
+  "blockId": 6,
+  "question": "Сколько дуг у полного графа К_{8}?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "28",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "16",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "27",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "17",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 265,
+  "blockId": 6,
+  "question": "Сколько дуг у полного графа К_{4}?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "6",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "7",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 266,
+  "blockId": 6,
+  "question": "Сколько дуг у полного графа К_{9}?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "36",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "18",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "19",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "33",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 267,
+  "blockId": 6,
+  "question": "Сколько дуг у полного графа К_{10}?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "45",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "54",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "10",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "21",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "25",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 268,
+  "blockId": 6,
+  "question": "Сколько дуг у полного графа К_{12}?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "66",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "12",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "25",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "60",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "36",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 269,
+  "blockId": 6,
+  "question": "Из города А в город В ведет 2 дороги, а из города В в город С – 3 дороги; имеется также 2 дороги из А в С, не проходящих через В. Сколькими способами можно добраться из А в С",
+  "answers": [
+   {
+    "id": "a",
+    "text": "8",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "9",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "10",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 270,
+  "blockId": 6,
+  "question": "Конечный граф это, если...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "число его вершин конечны.",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "число ребер графа конечно.",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "число его вершин счетно.",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "число вершин и число ребер конечно.",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "число изолированных вершин конечно",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 271,
+  "blockId": 6,
+  "question": "Дерево это -",
+  "answers": [
+   {
+    "id": "a",
+    "text": "конечный, связной, неориентированный граф, состоящий по крайней мере из двух вершин и не содержающий циклов.",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "конечный, связной, неориентированный граф.",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "конечный, неориентированный, имеющий по крайней мере две вершины граф",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "конечный, связной, состоящий по крайней мере из двух вершин граф",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "конечный граф, содержащий по крайней мере две вершины.",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 272,
+  "blockId": 6,
+  "question": "Из города А в город В ведет 2 дороги, а из города В в город С – 3 дороги. Сколькими способами можно добраться из А в С через В?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "6",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "3",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 273,
+  "blockId": 6,
+  "question": "Из города А в город В ведет 3 дороги, а из города В в город С – 5 дорог. Сколькими способами можно добраться из А в С через В?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "15",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "12",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "10",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "8",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "14",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 274,
+  "blockId": 6,
+  "question": "По приведенной ниже СКНФ найдите СДНФ формулы: {{img:q274s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q274a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q274b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q274c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q274d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q274e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 275,
+  "blockId": 6,
+  "question": "По приведенной ниже СКНФ найдите СДНФ формулы: {{img:q275s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q275a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q275b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q275c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q275d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q275e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 276,
+  "blockId": 6,
+  "question": "Найдите ранг формулы: {{img:q276s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "8",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "5",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 277,
+  "blockId": 6,
+  "question": "Ранг формулы - ...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "количество логических операций в формуле",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "длина формулы",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "истинность или ложность формулы",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "тип формулы",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "количество переменных в формуле",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 278,
+  "blockId": 6,
+  "question": "Найдите ранг формулы: {{img:q278s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "6",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "7",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "0",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 279,
+  "blockId": 6,
+  "question": "Найдите ранг формулы: {{img:q279s.png}}",
+  "answers": [
+   {
+    "id": "a",
+    "text": "7",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "6",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 280,
+  "blockId": 6,
+  "question": "Функция f^{*}(x_{1},x_{2},x_{3}), сопряженная с булевой функцией f(x_{1},x_{2},x_{3}), определяется следующим образом:",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q280a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q280b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q280c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q280d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q280e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 281,
+  "blockId": 6,
+  "question": "Сопряженная функция булевой функции f(x_{1},x_{2}) = x_{1} ∨ x_{2} определяется следующим образом:",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q281a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q281b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q281c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q281d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q281e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 282,
+  "blockId": 6,
+  "question": "Сопряженная функция булевой функции f(x_{1},x_{2}) = x_{1} → x_{2} определяется следующим образом:",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q282a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q282b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q282c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q282d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q282e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 283,
+  "blockId": 6,
+  "question": "Сопряженная функция булевой функции {{img:q283s.png}} определяется следующим",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q283a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q283b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q283c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q283d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q283e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 284,
+  "blockId": 6,
+  "question": "Приведена таблица истинности двух функций:\nПоказать аналитические выражения функций:",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q284a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q284b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q284c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q284d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q284e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "table": {
+    "head": [
+     "x",
+     "f₁(x)",
+     "f₂(x)"
+    ],
+    "rows": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": 285,
+  "blockId": 6,
+  "question": "Дана матрица инцидентности графа. deg_{+} 1 · deg_{−} 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 286,
+  "blockId": 6,
+  "question": "Дана матрица инцидентности графа. deg 1 · deg 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "6",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 287,
+  "blockId": 6,
+  "question": "Дана матрица инцидентности графа. deg 1 · deg_{−} 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "3",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "1",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 288,
+  "blockId": 6,
+  "question": "Дана матрица инцидентности графа. deg 5 · deg 2 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "4",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "6",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 289,
+  "blockId": 6,
+  "question": "Дана матрица инцидентности графа. deg 4 · deg 3 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "2",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "5",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "4",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "6",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 290,
+  "blockId": 6,
+  "question": "Дана матрица инцидентности графа. deg_{+} 4 + deg_{−} 1 = …",
+  "answers": [
+   {
+    "id": "a",
+    "text": "1",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "3",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "2",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "0",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "4",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a",
+  "figure": {
+   "matrix": [
+    [
+     -1,
+     1,
+     0,
+     0,
+     -1
+    ],
+    [
+     0,
+     -1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     -1,
+     0
+    ]
+   ],
+   "label": "B(G)"
+  }
+ },
+ {
+  "id": 291,
+  "blockId": 6,
+  "question": "Покажите равновесную формулу из формул?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q291a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q291b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q291c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q291d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q291e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 292,
+  "blockId": 6,
+  "question": "Покажите равновесную формулу из формул?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q292a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q292b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q292c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q292d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q292e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 293,
+  "blockId": 6,
+  "question": "Покажите равновесную формулу из формул?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q293a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q293b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q293c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q293d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q293e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 294,
+  "blockId": 6,
+  "question": "Покажите равновесную формулу из формул?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q294a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q294b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q294c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q294d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q294e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 295,
+  "blockId": 6,
+  "question": "Какое из этих равновесий ложно?",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q295a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q295b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q295c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q295d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q295e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 296,
+  "blockId": 6,
+  "question": "Формулу {{img:q296s.png}} следует преобразовать с использованием закона де Моргана.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q296a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q296b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q296c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q296d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q296e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 297,
+  "blockId": 6,
+  "question": "Из формулы {{img:q297s.png}} надо записать СКНФ.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q297a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q297b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q297c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q297d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q297e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 298,
+  "blockId": 6,
+  "question": "Из формулы {{img:q298s.png}} надо записать СДНФ.",
+  "answers": [
+   {
+    "id": "a",
+    "text": "",
+    "img": "q298a.png",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "",
+    "img": "q298b.png",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "",
+    "img": "q298c.png",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "",
+    "img": "q298d.png",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "",
+    "img": "q298e.png",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 299,
+  "blockId": 6,
+  "question": "Информационная безопасность это - ...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "государственные информационные ресурсы, а также состояние защиты прав личности и общественных интересов в сфере информации",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "разработка средств централизованного контроля и управления",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "качественная оценка устойчивости системы защиты информации",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "отобрать модель потенциального нарушителя",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "поиск максимального количества каналов незаконного доступа к информации в соответствии с выбранной моделью потенциального нарушителя",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ },
+ {
+  "id": 300,
+  "blockId": 6,
+  "question": "Защита информации это - ...",
+  "answers": [
+   {
+    "id": "a",
+    "text": "комплекс мероприятий, направленных на обеспечение информационной безопасности",
+    "isCorrect": true
+   },
+   {
+    "id": "b",
+    "text": "разработка средств централизованного контроля и управления",
+    "isCorrect": false
+   },
+   {
+    "id": "c",
+    "text": "качественная оценка устойчивости системы защиты информации",
+    "isCorrect": false
+   },
+   {
+    "id": "d",
+    "text": "отобрать образец потенциального нарушителя",
+    "isCorrect": false
+   },
+   {
+    "id": "e",
+    "text": "поиск максимального количества каналов незаконного доступа к информации в соответствии с выбранной моделью потенциального нарушителя",
+    "isCorrect": false
+   }
+  ],
+  "correctAnswerId": "a"
+ }
+]
