@@ -77,22 +77,22 @@
    },
    {
     "id": "b",
-    "text": "1;2}",
+    "text": "{2;3;4}",
     "isCorrect": false
    },
    {
     "id": "c",
-    "text": "1;2}",
+    "text": "{1;2;3;4}",
     "isCorrect": false
    },
    {
     "id": "d",
-    "text": "1;2}",
+    "text": "{4}",
     "isCorrect": false
    },
    {
     "id": "e",
-    "text": "1;2}",
+    "text": "{3;4}",
     "isCorrect": false
    }
   ],
