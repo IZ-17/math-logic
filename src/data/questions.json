@@ -4168,27 +4168,27 @@
   "answers": [
    {
     "id": "a",
-    "text": "$A_{25}^{4}$",
+    "text": "A<sub>25</sub><sup>4</sup>",
     "isCorrect": true
    },
    {
     "id": "b",
-    "text": "$A_{4}^{25}$",
+    "text": "A<sub>4</sub><sup>25</sup>",
     "isCorrect": false
    },
    {
     "id": "c",
-    "text": "$C_{25}^{4}$",
+    "text": "C<sub>25</sub><sup>4</sup>",
     "isCorrect": false
    },
    {
     "id": "d",
-    "text": "$C_{5}^{4}$",
+    "text": "C<sub>5</sub><sup>4</sup>",
     "isCorrect": false
    },
    {
     "id": "e",
-    "text": "$A_{5}^{4}$",
+    "text": "A<sub>5</sub><sup>4</sup>",
     "isCorrect": false
    }
   ],
