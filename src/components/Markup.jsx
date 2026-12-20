@@ -42,7 +42,7 @@ function parse(s, key = 'k') {
   }
   flush(); return out;
 }
-export function Markup({ text }) { return <>{parse(text || '')}</>; }
+export function Markup({ text }) { return <span>{parse(text || '')}</span>; }
 
 export function Figure({ fig }) {
   if (!fig) return null;
